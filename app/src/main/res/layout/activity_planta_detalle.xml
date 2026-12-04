@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo"
+    android:fitsSystemWindows="true"
+    tools:context=".PlantaDetalleActivity">
+
+    <!-- Barra superior con flecha de volver y título. -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/verde_oscuro"
+        app:layout_constraintTop_toTopOf="parent"
+        app:navigationIcon="?attr/homeAsUpIndicator"
+        app:navigationIconTint="@color/white"
+        app:title="@string/titulo_detalle_planta"
+        app:titleTextColor="@color/white" />
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/margen_pantalla">
+
+            <!-- Imagen grande de la planta. -->
+            <ImageView
+                android:id="@+id/imagenPlanta"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/tamano_imagen_detalle"
+                android:background="@drawable/bg_image_round"
+                android:contentDescription="@string/imagen_planta"
+                android:padding="@dimen/margen_pantalla"
+                android:scaleType="fitCenter"
+                tools:src="@drawable/planta_monstera" />
+
+            <!-- Datos de la planta. -->
+            <TextView
+                android:id="@+id/nombrePlanta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margen_grande"
+                android:textColor="@color/texto_primario"
+                android:textSize="@dimen/texto_titulo"
+                android:textStyle="bold"
+                tools:text="Monstera" />
+
+            <TextView
+                android:id="@+id/ubicacionPlanta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margen_pequeno"
+                android:textColor="@color/texto_secundario"
+                android:textSize="@dimen/texto_normal"
+                tools:text="Ubicación: Salón" />
+
+            <TextView
+                android:id="@+id/textoRiego"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margen_pequeno"
+                android:textColor="@color/texto_secundario"
+                android:textSize="@dimen/texto_normal"
+                tools:text="Último riego: 28/11/2026 · 09:30" />
+
+            <TextView
+                android:id="@+id/textoNotas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margen_pequeno"
+                android:textColor="@color/texto_secundario"
+                android:textSize="@dimen/texto_normal"
+                tools:text="Notas: Regar cuando la tierra esté seca al tacto." />
+
+            <!-- Pastilla con el estado de salud. -->
+            <TextView
+                android:id="@+id/estadoSalud"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margen_medio"
+                android:background="@drawable/bg_status_healthy"
+                android:paddingHorizontal="@dimen/padding_pastilla_horizontal"
+                android:paddingVertical="@dimen/padding_pastilla_vertical"
+                android:text="@string/estado_saludable"
+                android:textColor="@color/exito_texto"
+                android:textSize="@dimen/texto_pequeno"
+                android:textStyle="bold"
+                tools:text="Saludable" />
+
+            <Button
+                android:id="@+id/btnCambiarEstado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margen_medio"
+                android:backgroundTint="@color/verde_claro"
+                android:text="@string/cambiar_estado"
+                android:textColor="@color/white" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margen_pequeno"
+                android:text="@string/ayuda_detalle"
+                android:textColor="@color/texto_secundario"
+                android:textSize="@dimen/texto_pequeno" />
+
+            <Button
+                android:id="@+id/btnGuardarCambios"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margen_grande"
+                android:backgroundTint="@color/verde_primario"
+                android:text="@string/guardar_cambios"
+                android:textColor="@color/white" />
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

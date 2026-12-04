@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="@dimen/margen_pequeno"
+    android:background="@drawable/bg_card"
+    android:padding="@dimen/padding_tarjeta"
+    tools:context=".MainActivity">
+
+    <!-- Imagen de la planta. -->
+    <ImageView
+        android:id="@+id/imagenPlanta"
+        android:layout_width="@dimen/tamano_imagen_lista"
+        android:layout_height="@dimen/tamano_imagen_lista"
+        android:background="@drawable/bg_image_round"
+        android:contentDescription="@string/imagen_planta"
+        android:padding="@dimen/margen_pequeno"
+        android:scaleType="fitCenter"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:src="@drawable/planta_monstera" />
+
+    <!-- Nombre de la planta. -->
+    <TextView
+        android:id="@+id/nombrePlanta"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/margen_medio"
+        android:layout_marginEnd="@dimen/margen_pequeno"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/texto_primario"
+        android:textSize="@dimen/texto_normal"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toStartOf="@id/estadoSalud"
+        app:layout_constraintStart_toEndOf="@id/imagenPlanta"
+        app:layout_constraintTop_toTopOf="@id/imagenPlanta"
+        tools:text="Monstera" />
+
+    <!-- Ubicación de la planta. -->
+    <TextView
+        android:id="@+id/ubicacionPlanta"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/margen_medio"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textColor="@color/texto_secundario"
+        android:textSize="@dimen/texto_pequeno"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/imagenPlanta"
+        app:layout_constraintTop_toBottomOf="@id/nombrePlanta"
+        tools:text="Salón" />
+
+    <!-- Fecha y hora del último riego. -->
+    <TextView
+        android:id="@+id/textoRiego"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/margen_medio"
+        android:textColor="@color/texto_secundario"
+        android:textSize="@dimen/texto_muy_pequeno"
+        app:layout_constraintBottom_toBottomOf="@id/imagenPlanta"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/imagenPlanta"
+        tools:text="Último riego: 28/11/2026 · 09:30" />
+
+    <!-- Pastilla con el estado de salud. -->
+    <TextView
+        android:id="@+id/estadoSalud"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_status_healthy"
+        android:paddingHorizontal="@dimen/padding_pastilla_horizontal"
+        android:paddingVertical="@dimen/padding_pastilla_vertical"
+        android:text="@string/estado_saludable"
+        android:textColor="@color/exito_texto"
+        android:textSize="@dimen/texto_muy_pequeno"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Saludable" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="margen_pantalla">16dp</dimen>
+    <dimen name="margen_medio">12dp</dimen>
+    <dimen name="margen_pequeno">8dp</dimen>
+    <dimen name="margen_muy_pequeno">4dp</dimen>
+    <dimen name="margen_grande">24dp</dimen>
+    <dimen name="padding_tarjeta">12dp</dimen>
+    <dimen name="padding_campo">12dp</dimen>
+    <dimen name="padding_pastilla_horizontal">10dp</dimen>
+    <dimen name="padding_pastilla_vertical">4dp</dimen>
+    <dimen name="tamano_imagen_lista">72dp</dimen>
+    <dimen name="tamano_imagen_formulario">160dp</dimen>
+    <dimen name="tamano_imagen_detalle">220dp</dimen>
+    <dimen name="tamano_boton_accion">40dp</dimen>
+    <dimen name="texto_titulo">20sp</dimen>
+    <dimen name="texto_normal">16sp</dimen>
+    <dimen name="texto_pequeno">14sp</dimen>
+    <dimen name="texto_muy_pequeno">12sp</dimen>
+</resources>

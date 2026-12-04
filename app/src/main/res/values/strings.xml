@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">GreenTrack</string>
+
+    <!-- Pantalla principal -->
+    <string name="agregar_planta">Añadir planta</string>
+    <string name="imagen_planta">Imagen de la planta</string>
+    <string name="ultimo_riego">Último riego: %1$s</string>
+    <string name="estado_saludable">Saludable</string>
+    <string name="estado_necesita_atencion">Necesita atención</string>
+
+    <!-- Pantalla de nueva planta -->
+    <string name="titulo_nueva_planta">Nueva planta</string>
+    <string name="nombre">Nombre</string>
+    <string name="ubicacion">Ubicación</string>
+    <string name="notas">Notas (opcional)</string>
+    <string name="texto_ayuda_imagen">Elige una ilustración. Si no seleccionas ninguna, se usará la imagen genérica</string>
+    <string name="seleccionar_imagen">Seleccionar imagen</string>
+    <string name="imagen_generica">Imagen genérica</string>
+    <string name="monstera">Monstera</string>
+    <string name="sansevieria">Sansevieria</string>
+    <string name="pothos">Pothos</string>
+    <string name="ficus">Ficus</string>
+    <string name="cactus">Cactus</string>
+    <string name="seleccionar_fecha">Seleccionar fecha</string>
+    <string name="seleccionar_hora">Seleccionar hora</string>
+    <string name="guardar_planta">Guardar planta</string>
+
+    <!-- Pantalla de detalle -->
+    <string name="titulo_detalle_planta">Detalle de la planta</string>
+    <string name="ubicacion_detalle">Ubicación: %1$s</string>
+    <string name="notas_detalle">Notas: %1$s</string>
+    <string name="sin_notas">Sin notas</string>
+    <string name="cambiar_estado">Cambiar estado</string>
+    <string name="ayuda_detalle">Pulsa el botón para cambiar el estado de la planta.</string>
+    <string name="guardar_cambios">Guardar cambios</string>
+
+    <!-- Mensajes -->
+    <string name="error_nombre">Escribe el nombre de la planta</string>
+    <string name="error_ubicacion">Escribe la ubicación de la planta</string>
+    <string name="error_fecha">Selecciona la fecha del último riego</string>
+    <string name="error_hora">Selecciona la hora del último riego</string>
+    <string name="planta_guardada">Planta guardada</string>
+    <string name="cambios_guardados">Cambios guardados</string>
+</resources>

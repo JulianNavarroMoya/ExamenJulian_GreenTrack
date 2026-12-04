@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo"
+    android:fitsSystemWindows="true"
+    tools:context=".NuevaPlantaActivity">
+
+    <!-- Barra superior con flecha de volver y título. -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="@color/verde_oscuro"
+        app:layout_constraintTop_toTopOf="parent"
+        app:navigationIcon="?attr/homeAsUpIndicator"
+        app:navigationIconTint="@color/white"
+        app:title="@string/titulo_nueva_planta"
+        app:titleTextColor="@color/white" />
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/margen_pantalla">
+
+            <!-- Datos de la planta. -->
+            <EditText
+                android:id="@+id/campoNombre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card"
+                android:hint="@string/nombre"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:padding="@dimen/padding_campo"
+                android:textColor="@color/texto_primario"
+                android:textColorHint="@color/texto_secundario"
+                android:textSize="@dimen/texto_normal" />
+
+            <EditText
+                android:id="@+id/campoUbicacion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margen_medio"
+                android:background="@drawable/bg_card"
+                android:hint="@string/ubicacion"
+                android:importantForAutofill="no"
+                android:inputType="text"
+                android:padding="@dimen/padding_campo"
+                android:textColor="@color/texto_primario"
+                android:textColorHint="@color/texto_secundario"
+                android:textSize="@dimen/texto_normal" />
+
+            <EditText
+                android:id="@+id/campoNotas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margen_medio"
+                android:background="@drawable/bg_card"
+                android:gravity="top"
+                android:hint="@string/notas"
+                android:importantForAutofill="no"
+                android:inputType="textMultiLine"
+                android:minLines="3"
+                android:padding="@dimen/padding_campo"
+                android:textColor="@color/texto_primario"
+                android:textColorHint="@color/texto_secundario"
+                android:textSize="@dimen/texto_normal" />
+
+            <!-- Imagen y texto de ayuda. -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margen_grande"
+                android:text="@string/texto_ayuda_imagen"
+                android:textColor="@color/texto_secundario"
+                android:textSize="@dimen/texto_pequeno" />
+
+            <ImageView
+                android:id="@+id/imagenPlanta"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/tamano_imagen_formulario"
+                android:layout_marginTop="@dimen/margen_medio"
+                android:background="@drawable/bg_image_round"
+                android:contentDescription="@string/imagen_planta"
+                android:padding="@dimen/margen_pequeno"
+                android:scaleType="fitCenter"
+                tools:src="@drawable/ic_plant" />
+
+            <Button
+                android:id="@+id/btnSeleccionarImagen"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margen_medio"
+                android:backgroundTint="@color/verde_claro"
+                android:text="@string/seleccionar_imagen"
+                android:textColor="@color/white" />
+
+            <!-- Fecha y hora del último riego. -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margen_medio"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnFecha"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="@dimen/margen_muy_pequeno"
+                    android:layout_weight="1"
+                    android:backgroundTint="@color/verde_claro"
+                    android:text="@string/seleccionar_fecha"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/texto_pequeno" />
+
+                <Button
+                    android:id="@+id/btnHora"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/margen_muy_pequeno"
+                    android:layout_weight="1"
+                    android:backgroundTint="@color/verde_claro"
+                    android:text="@string/seleccionar_hora"
+                    android:textColor="@color/white"
+                    android:textSize="@dimen/texto_pequeno" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnGuardar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/margen_grande"
+                android:backgroundTint="@color/verde_primario"
+                android:text="@string/guardar_planta"
+                android:textColor="@color/white" />
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
